@@ -8,5 +8,4 @@ Branching and Merging:
 - Merging: Feature branches should merge into the main branch when all tests and code reviews are considered. A pull request can be utilized to consider collaborative reviews.
 
 Documentation:
-README.md should be updated with new features or changes.
-Give good documentation to each function and class so that the documentation stays clear.
+README.md will be updated will all new information relevant to the project.
